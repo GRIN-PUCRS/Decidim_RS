@@ -5,6 +5,8 @@ services:
     env_file:
       - .env.production
     environment:
+      - RAILS_LOG_TO_STDOUT=true
+      - RAILS_LOG_LEVEL=info
       - PORT=3000
       - DATABASE_HOST=pg
       - DATABASE_NAME=${DATABASE_NAME}
@@ -29,6 +31,8 @@ services:
     env_file:
       - .env.production
     environment:
+      - RAILS_LOG_TO_STDOUT=true
+      - RAILS_LOG_LEVEL=info
       - DATABASE_HOST=pg
       - DATABASE_NAME=${DATABASE_NAME}
       - DECIDIM_DATABASE_NAME=${DECIDIM_DATABASE_NAME}
